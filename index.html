@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bakti Mahasiswa Pendidikan Matematika PSDKU Unpatti</title>
+
+    <style>
+        /* PENGATURAN DASAR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            background: #003366;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h2 {
+            color: #ffcc33;
+            font-size: 23px;
+        }
+
+        .logo p {
+            font-size: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc33;
+        }
+
+        /* BERANDA */
+        .hero {
+            min-height: 550px;
+            background:
+                linear-gradient(
+                    rgba(0, 35, 75, 0.8),
+                    rgba(0, 35, 75, 0.8)
+                ),
+                url("background.jpg");
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            color: #ffcc33;
+            letter-spacing: 3px;
+        }
+
+        .hero-content h2 {
+            font-size: 30px;
+            margin: 10px 0;
+        }
+
+        .hero-content h3 {
+            font-size: 21px;
+        }
+
+        .hero-content p {
+            margin: 10px 0 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffcc33;
+            color: #003366;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* SEMUA SECTION */
+        section {
+            padding: 70px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #003366;
+            font-size: 30px;
+        }
+
+        .garis {
+            width: 80px;
+            height: 4px;
+            background: #ffcc33;
+            margin: 12px auto 30px;
+        }
+
+        /* TENTANG */
+        .tentang {
+            background: white;
+            text-align: center;
+        }
+
+        .tentang p {
+            max-width: 850px;
+            margin: auto;
+            text-align: justify;
+        }
+
+        /* TUJUAN */
+        .tujuan-container,
+        .kegiatan-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card,
+        .kegiatan-card {
+            background: white;
+            padding: 30px 20px;
+            width: 280px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover,
+        .kegiatan-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            font-size: 35px;
+            color: #ffcc33;
+        }
+
+        .card h4,
+        .kegiatan-card h4 {
+            color: #003366;
+            margin: 10px 0;
+        }
+
+        /* KEGIATAN */
+        .kegiatan {
+            background: #eaf1f8;
+        }
+
+        .kegiatan-card h3 {
+            font-size: 40px;
+        }
+
+        /* GALERI */
+        .galeri {
+            background: white;
+        }
+
+        .galeri-container {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .foto {
+            width: 300px;
+            background: #f5f7fa;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .foto img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .foto p {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #003366;
+        }
+
+        /* KONTAK */
+        .kontak {
+            text-align: center;
+            background: #eaf1f8;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #002244;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE / TAMPILAN HP */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .hero-content h1 {
+                font-size: 32px;
+            }
+
+            .hero-content h2 {
+                font-size: 23px;
+            }
+
+            section {
+                padding: 50px 6%;
+            }
+
+            .card,
+            .kegiatan-card,
+            .foto {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <h2>BAKTI MAHASISWA</h2>
+            <p>Pendidikan Matematika PSDKU Unpatti</p>
+        </div>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kegiatan">Kegiatan</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- BERANDA -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <h1>BAKTI MAHASISWA</h1>
+            <h2>Pendidikan Matematika</h2>
+            <h3>PSDKU Universitas Pattimura</h3>
+            <p>Kabupaten Maluku Barat Daya</p>
+
+            <a href="#tentang" class="btn">
+                Jelajahi Kegiatan
+            </a>
+        </div>
+    </section>
+
+    <!-- TENTANG KEGIATAN -->
+    <section class="tentang" id="tentang">
+        <h2>Tentang Kegiatan</h2>
+        <div class="garis"></div>
+
+        <p>
+            Kegiatan Bakti Mahasiswa merupakan salah satu bentuk
+            pengabdian mahasiswa Program Studi Pendidikan Matematika,
+            Program Studi di Luar Kampus Utama (PSDKU)
+            Universitas Pattimura di Kabupaten Maluku Barat Daya.
+
+            Kegiatan ini bertujuan untuk meningkatkan kepedulian
+            sosial, mengembangkan kreativitas, serta menerapkan
+            ilmu pengetahuan yang diperoleh selama perkuliahan
+            dalam kehidupan bermasyarakat.
+
+            Melalui kegiatan ini, mahasiswa diharapkan mampu
+            memberikan kontribusi nyata bagi masyarakat,
+            khususnya dalam bidang pendidikan.
+        </p>
+    </section>
+
+    <!-- TUJUAN KEGIATAN -->
+    <section class="tujuan">
+        <h2>Tujuan Kegiatan</h2>
+        <div class="garis"></div>
+
+        <div class="tujuan-container">
+
+            <div class="card">
+                <h3>01</h3>
+                <h4>Pengabdian Mahasiswa</h4>
+                <p>
+                    Meningkatkan kepedulian mahasiswa
+                    terhadap lingkungan.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>02</h3>
+                <h4>Pendidikan</h4>
+                <p>
+                    Meningkatkan motivasi dan minat belajar
+                    matematika bagi generasi muda.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>03</h3>
+                <h4>Kebersamaan</h4>
+                <p>
+                    Mempererat hubungan antara mahasiswa,
+                    dosen.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROGRAM KEGIATAN -->
+    <section class="kegiatan" id="kegiatan">
+        <h2>Program Kegiatan</h2>
+        <div class="garis"></div>
+
+        <div class="kegiatan-container">
+
+            <div class="kegiatan-card">
+                <h3>📚</h3>
+                <h4>Bakti Pendidikan</h4>
+                <p>
+                    Kegiatan mengajar dan pendampingan
+                    belajar matematika bagi siswa.
+                </p>
+            </div>
+
+            <div class="kegiatan-card">
+                <h3>🌱</h3>
+                <h4>Bakti Lingkungan</h4>
+                <p>
+                    Kegiatan membersihkan dan menjaga
+                    kebersihan lingkungan.
+                </p>
+            </div>
+
+            <div class="kegiatan-card">
+                <h3>🤝</h3>
+                <h4>Bakti Antar Prongram Studi</h4>
+                <p>
+                    Kegiatan bakti sebagai bentuk
+                    kepedulian terhadap antar prodi.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="galeri" id="galeri">
+        <h2>Galeri Kegiatan</h2>
+        <div class="garis"></div>
+
+        <div class="galeri-container">
+
+            <div class="foto">
+                <img src="foto1.jpeg" alt="Kegiatan Bakti Mahasiswa 1">
+                <p>Kegiatan Bakti Mahasiswa</p>
+            </div>
+
+            <div class="foto">
+                <img src="foto4.jpeg" alt="Kegiatan Bakti Mahasiswa 2">
+                <p>Membersikan ruang kelas</p>
+            </div>
+
+            <div class="foto">
+                <img src="foto3.jpeg" alt="Kegiatan Bakti Mahasiswa 3">
+                <p>Membuang sampah</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak" id="kontak">
+        <h2>Informasi Kegiatan</h2>
+        <div class="garis"></div>
+
+        <p>
+            Program Studi Pendidikan Matematika<br>
+            Program Studi di Luar Kampus Utama (PSDKU)<br>
+            Universitas Pattimura<br>
+            Kabupaten Maluku Barat Daya
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Bakti Mahasiswa Pendidikan Matematika
+        </p>
+
+        <p>
+            PSDKU Universitas Pattimura - Maluku Barat Daya
+            Website ini dibuat oleh Ruth Unawekla,untuk memenuhi mata kuliah pemrograman web
+        </p>
+    </footer>
+
+</body>
+</html>
